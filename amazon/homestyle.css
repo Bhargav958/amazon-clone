@@ -1,0 +1,395 @@
+/* GLOBAL STYLES */
+* {
+    margin: 0px;
+    font-family: Arial, sans-serif;
+    /* Crucial change for layout management */
+    box-sizing: border-box; 
+}
+
+/* -------------------- 1. NAVIGATION BAR -------------------- */
+.nav-bar {
+    height: 60px;
+    background-color: #131921; /* Darker, more accurate Amazon black */
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 10px;
+}
+
+/* Hover Border */
+.border {
+    border: 1px solid transparent;
+    padding: 8px; /* Added padding for a larger hover area */
+    cursor: pointer;
+    border-radius: 2px;
+}
+
+.border:hover {
+    border: 1px solid white;
+}
+
+/* Logo */
+.nav-logo {
+    height: 50px;
+    width: 135px;
+    display: flex; /* Helps center the logo */
+    align-items: center;
+}
+
+.logo {
+    /* Assuming amazon_logo.png is the logo image */
+    background-image: url("amazon_logo.png"); 
+    background-size: contain; 
+    background-repeat: no-repeat;
+    height: 45px;
+    width: 100px;
+    /* Use margin: 0 auto for centering if needed, otherwise rely on flexbox */
+}
+
+/* Delivery Address */
+.nav-add {
+    margin-right: 15px;
+}
+
+.a1 {
+    margin-left: 17px; 
+    font-size: 12px;
+    color: #CCCCCC;
+}
+
+.a2 {
+    font-size: 1rem;
+    font-weight: 700;
+}
+
+.add-icon {
+    display: flex;
+    align-items: center;
+    margin-top: -3px; 
+}
+
+/* Search Bar */
+.nav-search {
+    display: flex;
+    width: 600px;
+    height: 40px;
+    margin: 0 15px; 
+    border-radius: 5px;
+    overflow: hidden; 
+}
+
+.nav-search:focus-within { /* Better than :hover for focus indication */
+    border: 3px solid #FEBD69;
+}
+
+.search-select {
+    background-color: #f3f3f3; 
+    width: 50px;
+    text-align: center;
+    border: none;
+    border-right: 1px solid #ccc; 
+    color: #555; 
+    padding-left: 5px;
+    font-size: 12px;
+}
+
+.search-in {
+    width: 100%;
+    font-size: 1rem; 
+    border: none;
+    padding-left: 10px;
+}
+
+.search-icon {
+    color: #131921;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.2rem;
+    width: 45px;
+    background-color: #febd69; 
+}
+
+/* Language Dropdown */
+.nav-lang {
+    width: auto; 
+    display: flex;
+    align-items: center;
+}
+
+.flag {
+    width: 20px;
+    height: 14px;
+    /* Assuming flag.jpeg is the flag image */
+    background-image: url("flag.jpeg");
+    background-size: cover;
+    margin-right: 5px;
+}
+
+.a3 {
+    display: flex;
+    align-items: center;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+/* Sign In, Orders */
+.nav-a1 {
+    font-size: 12px;
+}
+
+.nav-a2 {
+    font-size: 14px;
+    font-weight: 700;
+    white-space: nowrap; /* Prevent text wrapping */
+    display: flex;
+    align-items: center;
+}
+
+/* Cart */
+.nav-cart {
+    display: flex;
+    align-items: flex-end; 
+    position: relative;
+    height: 50px; 
+    padding: 8px 5px;
+    margin-right: 10px;
+}
+
+.nav-cart i {
+    font-size: 30px;
+    position: absolute;
+    top: 12px;
+    left: 8px;
+}
+
+.nav-a3 {
+    font-size: 14px;
+    font-weight: 700;
+    margin-left: 30px; 
+    white-space: nowrap;
+}
+
+/* -------------------- 2. MENU BAR -------------------- */
+.nav-menu {
+    background-color: #232f3e;
+    height: 40px; /* Reduced height for menu bar */
+    color: white;
+    display: flex;
+    align-items: center;
+    padding: 0 10px;
+    font-size: 0.9rem;
+}
+
+.menu-all {
+    display: flex;
+    align-items: center;
+    font-weight: 700;
+    margin-right: 10px;
+}
+
+.menu-all i {
+    margin-right: 5px;
+}
+
+.menu p {
+    display: inline;
+    margin-right: 10px;
+    padding: 6px 4px;
+}
+
+.menu-prime {
+    margin-left: auto; /* Pushes this element to the far right */
+    font-weight: 700;
+    padding: 6px 4px;
+}
+
+/* -------------------- 3. HERO SECTION -------------------- */
+.hero-sec {
+    height: 300px;
+    /* Assuming im2.jpg is the hero image */
+    background-image: url("im2.jpg"); 
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+}
+
+.hero-mes {
+    background-color: white;
+    color: black;
+    height : 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.88rem;
+    width: 90%;
+    margin-bottom: 25px;
+    border-radius: 2px;
+}
+
+.hero-mes a {
+    color: #007185;
+    text-decoration: none;
+    margin-left: 5px;
+}
+
+/* -------------------- 4. MAIN CONTENT -------------------- */
+.main {
+    background-color: #e3e6e6; /* Lighter background for the main section */
+    padding: 20px 0;
+}
+
+.main-row {
+    display: flex;
+    justify-content: space-evenly;
+    margin-bottom: 20px;
+    padding: 0 10px;
+}
+
+.box {
+    height: 420px; /* Increased height to accommodate space */
+    width: 24%; /* Slightly increased width */
+    background-color: white;
+    padding: 20px 0px 15px;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.1); 
+    border-radius: 4px;
+}
+
+.ft {
+    font-size: 21px; /* Closer to Amazon size */
+    margin-left: 25px;
+    margin-bottom: 10px;
+}
+
+.log {
+    margin: 0px 20px;
+    height: 300px; /* Adjusted image display height */
+    background-size: cover;
+    background-position: center; 
+}
+
+/* Individual box background images (ensure these image files exist) */
+.l1 { background-image: url(box1_image.jpg); }
+.l2 { background-image: url(box2_image.jpg); }
+.l3 { background-image: url(box3_image.jpg); }
+/* box4 image removed to make way for the sign-in prompt */
+.l4 { background-image: none; height: 0; } 
+.l5 { background-image: url(box5_image.jpg); }
+.l6 { background-image: url(box6_image.jpg); }
+.l7 { background-image: url(box7_image.jpg); }
+.l8 { background-image: url(box8_image.jpg); }
+
+.box a {
+    color: #007185; 
+    font-size: 13px;
+    margin-left: 25px;
+    display: block; 
+    margin-top: 15px;
+    text-decoration: none;
+}
+
+.box a:hover {
+    color: #c45500;
+    text-decoration: underline;
+}
+
+/* Specific styling for the Sign-in Box */
+.sign-in-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+    text-align: center;
+}
+
+.sign-in-box .ft {
+    margin-left: 0;
+    text-align: left;
+}
+
+.sign-in-button {
+    background-color: #FFD814;
+    border: 1px solid #FCD200;
+    border-radius: 8px;
+    padding: 8px 0;
+    width: 80%;
+    font-weight: 700;
+    cursor: pointer;
+    font-size: 13px;
+    margin-top: 15px;
+    transition: background-color 0.1s;
+}
+
+.sign-in-button:hover {
+    background-color: #F7CA00;
+}
+
+/* -------------------- 5. FOOTER -------------------- */
+footer {
+    margin-top: 20px;
+}
+
+.f1 {
+    background-color: #37475a; 
+    padding: 15px 0px;
+    text-align: center;
+    color: white;
+    font-size: 0.85rem;
+    cursor: pointer;
+}
+
+.f1:hover {
+    background-color: #485769;
+}
+
+.f2 {
+    background-color: #232F3E;
+    color: white;
+    padding: 40px 0;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: flex-start; /* Items align to the top */
+}
+
+.f21 {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 0 10px;
+}
+
+.f21 h4 {
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.f21 p {
+    font-size: 14px;
+    color: #DDD;
+    cursor: pointer;
+    transition: text-decoration 0.1s;
+}
+
+.f21 p:hover {
+    text-decoration: underline;
+}
+
+.f3 {
+    background-color: #232F3E;
+    border-top: 1px solid #3a4553;
+    padding: 20px 0 50px 0;
+    text-align: center; 
+}
+
+.f3 .logo { 
+    background-size: contain; 
+    background-repeat: no-repeat;
+    height: 30px; 
+    width: 68px; 
+    margin: 0 auto; 
+    /* Ensures the logo is visible in this specific context */
+    background-image: url(amazon_logo.png); 
+}
